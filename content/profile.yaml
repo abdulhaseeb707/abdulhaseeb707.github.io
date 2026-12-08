@@ -18,8 +18,8 @@ person:
   label: Business Economics graduate · MPhil Economics student · Lahore   # also under the name on the CV; not "Economist" yet
   headline: Abdul Haseeb Khan
   intro:
-    - I'm doing an MPhil in Economics at the University of the Punjab, where I also finished my BS in Business Economics.
-    - I've represented Pakistan twice in Russia, trained at Meezan Bank, and written a working paper on inflation and company profits. I'm also a member of the International Movement for Financial Security.
+    - I'm a Personal Banking Officer at Meezan Bank and an MPhil Economics student at the University of the Punjab, where I also finished my BS in Business Economics.
+    - I've represented Pakistan twice in Russia and written a working paper on inflation and company profits. I'm also a member of the International Movement for Financial Security.
   portrait: photos/portrait.jpg
   facts:
     - figure: "3.29"
@@ -121,6 +121,14 @@ research:
 # ─── Work and recognition: one line each ────────────────────────────────────
 #   proof: image: (opens in the viewer) | file: /files/x.pdf | url: https://…
 highlights:
+  - id: meezan-pbo
+    title: Personal Banking Officer (PBO)
+    org: Meezan Bank
+    when: Dec 2026 – present
+    place: Lahore
+    line: I grow retail deposits, advise clients on Islamic banking products, and handle KYC/AML onboarding.
+    logo: logos/meezan-bank.png
+
   - id: iofs
     title: Prize winner
     org: International Olympiad on Financial Security
@@ -319,7 +327,7 @@ places:
     country: Pakistan
     when: Home
     at: [74.3587, 31.5204]
-    line: I studied at the University of the Punjab and trained at Meezan Bank here.
+    line: I studied at the University of the Punjab and work at Meezan Bank here.
   - name: Krasnoyarsk
     country: Russia
     when: Oct 2025
@@ -366,12 +374,9 @@ languages:
 cv:
   showPhone: true
   summary: >-
-    Business Economics graduate from the University of the Punjab, now studying for an MPhil in Economics.
-    Experience in banking as a MeezanShip trainee at Meezan Bank, and international exposure in financial security, economic
-    development and entrepreneurship. Represented Pakistan twice in Russia: at the International Olympiad on Financial
-    Security in 2025 and at the International Festival of Youth in 2026. Author of an independent working paper on inflation and the
-    profitability of 441 listed firms in Pakistan. Interested in financial inclusion and practical solutions to
-    economic and social challenges.
+    Personal Banking Officer at Meezan Bank, Business Economics graduate and MPhil Economics student at the University
+    of the Punjab. Represented Pakistan twice in Russia (IOFS 2025; International Festival of Youth 2026) and authored
+    a working paper on inflation and profits of 441 listed Pakistani firms.
   sections:
     - title: Education
       entries:
@@ -401,15 +406,20 @@ cv:
             - "Showed that operating profit grew 6.4 times in rupees but ended about 3% lower after inflation. Wrote a 21-page paper, a two-page summary and slides."
     - title: Experience
       entries:
+        - title: Personal Banking Officer (PBO)
+          org: Meezan Bank Limited, Lahore · Full-time
+          dates: Dec 2026 – present
+          bullets:
+            - "Acquire new-to-bank clients, grow deposits to meet branch targets and manage retail/HNW portfolios."
+            - "Cross-sell Car Ijarah, Easy Home, Takaful, Roshan Digital Accounts and Meezan mutual funds."
+            - "Handle KYC/AML onboarding, biometric/payroll visits and card/digital requests under SBP and Shariah."
         # as on LinkedIn: MeezanShip Trainee, internship, four months at a Lahore branch
         - title: MeezanShip Trainee (internship)
           org: Meezan Bank Limited, Lahore
           dates: Jun – Sep 2026
           bullets:
-            - "Onboarded clients onto Shariah-compliant savings and current accounts and helped mobilise deposits."
-            - "Supported assessments for Islamic financing products, including Murabaha and Diminishing Musharakah."
-            - "Ran AML/CFT checks during client onboarding, in line with SBP regulations and Shariah governance rules."
-            - "Helped customers move to digital banking and introduced them to other halal financial products."
+            - "Onboarded clients onto Islamic accounts, supported deposits and guided digital banking adoption."
+            - "Assisted with Murabaha and Diminishing Musharakah assessments and AML/CFT checks under SBP rules."
     - title: Honours and awards
       entries:
         - title: Winner's Diploma, International Financial Security Dictation
